@@ -65,7 +65,7 @@ tabulate==0.10.0
 tomli==2.5.0
 tomli_w==1.2.0
 toolz==1.2.0
-tqdm==4.70.1
+tqdm==4.70.2
 typer==0.29.5
 typer-slim==0.24.0
 typing_extensions==4.16.0
