@@ -34,7 +34,7 @@ numpy==2.5.5
 packageurl-python==0.17.6
 packaging==26.4
 pandas==3.1.2
-pandas_market_calendars==5.7.1
+pandas_market_calendars==5.7.3
 peewee==4.5.3
 pillow==13.0.0
 pip-api==0.0.35
