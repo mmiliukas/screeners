@@ -44,7 +44,7 @@ platformdirs==4.14.10
 playwright==1.66.0
 protobuf==7.37.0
 py-serializable==2.2.0
-pyarrow==26.0.1
+pyarrow==27.0.0
 pycparser==3.12
 pyee==14.0.0
 Pygments==2.21.0
