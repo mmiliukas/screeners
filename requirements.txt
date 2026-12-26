@@ -41,7 +41,7 @@ pip-api==0.0.35
 pip-requirements-parser==32.0.1
 pip_audit==2.10.1
 platformdirs==4.16.0
-playwright==1.66.0
+playwright==1.66.1
 protobuf==7.37.1
 py-serializable==2.2.0
 pyarrow==27.0.0
