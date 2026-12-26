@@ -46,7 +46,7 @@ protobuf==7.37.1
 py-serializable==2.2.0
 pyarrow==27.0.0
 pycparser==3.12
-pyee==14.0.0
+pyee==16.1.0
 Pygments==2.21.1
 pyluach==2.3.0
 pyparsing==3.3.4
