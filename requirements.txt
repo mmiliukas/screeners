@@ -52,7 +52,7 @@ pyluach==2.3.0
 pyparsing==3.3.3
 python-dateutil==4.0.0
 pytz==2026.6
-PyYAML==6.0.4
+PyYAML==6.0.5
 requests==2.34.2
 rich==15.0.0
 scipy==1.18.1
