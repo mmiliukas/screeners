@@ -1,5 +1,4 @@
 date,date_timestamp,is_weekend,is_holiday,is_non_working_day
-2025-12-31,1767139200000,False,False,False
 2026-01-01,1767225600000,False,True,True
 2026-01-02,1767312000000,False,False,False
 2026-01-03,1767398400000,True,False,True
@@ -730,3 +729,4 @@ date,date_timestamp,is_weekend,is_holiday,is_non_working_day
 2027-12-29,1830038400000,False,False,False
 2027-12-30,1830124800000,False,False,False
 2027-12-31,1830211200000,False,False,False
+2028-01-01,1830297600000,True,False,True
